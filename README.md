@@ -1,1 +1,22 @@
-# ipt2-gradecalc01
+# ipt2-gradecalc
+
+It computes a final grade (30% prelim, 30% midterm, 40% finals) and a PASSED/FAILED remark.
+
+<!-- Activity 3: paste your CI status badge on the next line -->
+
+## Team
+
+Team description: I am Angelica and my partner is Santalyn, we are building this IT project.
+
+| Role      | Name            | GitHub username       |
+|-----------|-----------------|-----------------------|
+| Partner A | Santalyn Morado | santalynlopez17-wq    |
+| Partner B | Angelica Wagas  | angelicawagas572-rgb  |
+
+## How to run the tests
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest -v
